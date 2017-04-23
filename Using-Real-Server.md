@@ -7,3 +7,7 @@ If it's different at your machine, you should modify the correspondent entry ins
 of the `Samples.Specifications.Server.Host` project.
 
 The same goes for the Server endpoint. The default one resides at the port `32064`. If this port is used by another application or otherwise unavailable at your machine, you should modify the correspondent entry inside `App.config` file of the `Samples.Specifications.Client.Data.Real.Providers` project.
+
+Additionally you should install the correspondent SDK that's required by the server.
+You can find it here:
+(https://go.microsoft.com/fwlink/?LinkID=835014)
